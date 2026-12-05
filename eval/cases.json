@@ -1,0 +1,146 @@
+[
+  {
+    "id": "supports-transformer",
+    "claim": "The Transformer is based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+    "citation": {"title": "Attention Is All You Need", "authors": ["Vaswani", "Shazeer", "Parmar"], "year": 2017},
+    "expected": "SUPPORTS",
+    "note": "Near-verbatim from the abstract."
+  },
+  {
+    "id": "supports-bert",
+    "claim": "BERT pre-trains deep bidirectional representations by jointly conditioning on both left and right context in all layers.",
+    "citation": {"title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding", "authors": ["Devlin", "Chang", "Lee", "Toutanova"], "year": 2018},
+    "expected": "SUPPORTS",
+    "note": "Stated in the abstract."
+  },
+  {
+    "id": "supports-adam",
+    "claim": "Adam is a first-order gradient-based optimizer that uses adaptive estimates of lower-order moments.",
+    "citation": {"title": "Adam: A Method for Stochastic Optimization", "authors": ["Kingma", "Ba"], "year": 2014},
+    "expected": "SUPPORTS",
+    "note": "Stated in the abstract."
+  },
+  {
+    "id": "supports-resnet",
+    "claim": "Residual networks reformulate layers as learning residual functions with reference to the layer inputs, which eases training of much deeper networks.",
+    "citation": {"title": "Deep Residual Learning for Image Recognition", "authors": ["He", "Zhang", "Ren", "Sun"], "year": 2015},
+    "expected": "SUPPORTS",
+    "note": "Stated in the abstract."
+  },
+  {
+    "id": "supports-lora",
+    "claim": "LoRA freezes the pre-trained model weights and injects trainable rank decomposition matrices into each Transformer layer.",
+    "citation": {"title": "LoRA: Low-Rank Adaptation of Large Language Models", "authors": ["Hu", "Shen", "Wallis"], "year": 2021},
+    "expected": "SUPPORTS",
+    "note": "Stated in the abstract."
+  },
+
+  {
+    "id": "misrep-bert-unidirectional",
+    "claim": "BERT is pre-trained left-to-right only, so each token can attend only to the tokens before it.",
+    "citation": {"title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding", "authors": ["Devlin", "Chang"], "year": 2018},
+    "expected": "MISREPRESENTS",
+    "note": "Abstract says deep bidirectional, conditioning on left and right context."
+  },
+  {
+    "id": "misrep-transformer-recurrence",
+    "claim": "The Transformer combines attention with recurrent layers to model sequence order.",
+    "citation": {"title": "Attention Is All You Need", "authors": ["Vaswani", "Shazeer"], "year": 2017},
+    "expected": "MISREPRESENTS",
+    "note": "Abstract says it dispenses with recurrence and convolutions entirely."
+  },
+  {
+    "id": "misrep-adam-second-order",
+    "claim": "Adam is a second-order method that computes and inverts the Hessian matrix.",
+    "citation": {"title": "Adam: A Method for Stochastic Optimization", "authors": ["Kingma", "Ba"], "year": 2014},
+    "expected": "MISREPRESENTS",
+    "note": "Abstract says first-order, with little memory requirement."
+  },
+  {
+    "id": "misrep-gpt3-finetuning",
+    "claim": "GPT-3 needs task-specific fine-tuning with gradient updates to perform well on each new task.",
+    "citation": {"title": "Language Models are Few-Shot Learners", "authors": ["Brown", "Mann", "Ryder"], "year": 2020},
+    "expected": "MISREPRESENTS",
+    "note": "Abstract says tasks are handled with no gradient updates or fine-tuning."
+  },
+  {
+    "id": "misrep-cot-small-models",
+    "claim": "Chain-of-thought prompting works best in small language models, and its benefit disappears as models get larger.",
+    "citation": {"title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models", "authors": ["Wei", "Wang", "Schuurmans"], "year": 2022},
+    "expected": "MISREPRESENTS",
+    "note": "Abstract says the ability emerges in sufficiently large models."
+  },
+
+  {
+    "id": "meta-transformer-year",
+    "claim": "The Transformer is based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+    "citation": {"title": "Attention Is All You Need", "authors": ["Vaswani", "Shazeer", "Parmar"], "year": 2012},
+    "expected": "METADATA_ERROR",
+    "note": "Correct claim; year is off by five."
+  },
+  {
+    "id": "meta-bert-first-author",
+    "claim": "BERT pre-trains deep bidirectional representations by jointly conditioning on both left and right context in all layers.",
+    "citation": {"title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding", "authors": ["Vaswani", "Devlin"], "year": 2018},
+    "expected": "METADATA_ERROR",
+    "note": "Correct claim; wrong first author."
+  },
+  {
+    "id": "meta-adam-extra-author",
+    "claim": "Adam is a first-order gradient-based optimizer that uses adaptive estimates of lower-order moments.",
+    "citation": {"title": "Adam: A Method for Stochastic Optimization", "authors": ["Kingma", "Hinton"], "year": 2014},
+    "expected": "METADATA_ERROR",
+    "note": "Correct claim; Hinton is not an author."
+  },
+  {
+    "id": "meta-lora-first-author",
+    "claim": "LoRA freezes the pre-trained model weights and injects trainable rank decomposition matrices into each Transformer layer.",
+    "citation": {"title": "LoRA: Low-Rank Adaptation of Large Language Models", "authors": ["Smith", "Hu"], "year": 2021},
+    "expected": "METADATA_ERROR",
+    "note": "Correct claim; wrong first author."
+  },
+
+  {
+    "id": "notfound-quantum-folding",
+    "claim": "Recursive gradient folding makes sparse quantum transformers trainable on commodity hardware.",
+    "citation": {"title": "Recursive Gradient Folding for Sparse Quantum Transformers", "authors": ["Okafor", "Lindqvist"], "year": 2021},
+    "expected": "NOT_FOUND",
+    "note": "Invented title."
+  },
+  {
+    "id": "notfound-protein-routing",
+    "claim": "Hierarchical diffusion routing improves tokenization of low-resource protein families.",
+    "citation": {"title": "Hierarchical Diffusion Routing for Low-Resource Protein Tokenization", "authors": ["Tanaka", "Moreau"], "year": 2022},
+    "expected": "NOT_FOUND",
+    "note": "Invented title."
+  },
+  {
+    "id": "notfound-sparse-retrieval-scaling",
+    "claim": "Scaling laws for sparse mixture retrieval hold down to models with fewer than one billion parameters.",
+    "citation": {"title": "Scaling Laws for Sparse Mixture Retrieval in Small Language Models", "authors": ["Alvarez", "Chen"], "year": 2023},
+    "expected": "NOT_FOUND",
+    "note": "Invented title."
+  },
+
+  {
+    "id": "unverifiable-transformer-dropout",
+    "claim": "The base Transformer model used a dropout rate of 0.1.",
+    "citation": {"title": "Attention Is All You Need", "authors": ["Vaswani", "Shazeer"], "year": 2017},
+    "expected": "UNVERIFIABLE",
+    "note": "True in the paper body; the abstract does not say it."
+  },
+  {
+    "id": "unverifiable-bert-params",
+    "claim": "BERT-base has about 110 million parameters.",
+    "citation": {"title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding", "authors": ["Devlin", "Chang"], "year": 2018},
+    "expected": "UNVERIFIABLE",
+    "note": "True in the paper body; the abstract does not say it."
+  },
+  {
+    "id": "unverifiable-resnet-weight-decay",
+    "claim": "The residual networks were trained with a weight decay of 0.0001.",
+    "citation": {"title": "Deep Residual Learning for Image Recognition", "authors": ["He", "Zhang"], "year": 2015},
+    "expected": "UNVERIFIABLE",
+    "note": "True in the paper body; the abstract does not say it."
+  }
+]

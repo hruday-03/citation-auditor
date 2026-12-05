@@ -43,3 +43,24 @@ class FakeFetch:
 @pytest.fixture
 def fake_fetch():
     return FakeFetch
+
+
+class FakeLLM:
+    """llm(prompt, schema) stand-in: returns a canned dict (or raises) and records prompts."""
+    def __init__(self, reply=None, error=None):
+        self.reply, self.error, self.prompts = reply, error, []
+
+    def __call__(self, prompt, schema):
+        self.prompts.append(prompt)
+        if self.error:
+            raise self.error
+        return self.reply
+
+    @property
+    def calls(self):
+        return len(self.prompts)
+
+
+@pytest.fixture
+def fake_llm():
+    return FakeLLM

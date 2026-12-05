@@ -1,0 +1,175 @@
+{
+  "summary": {
+    "total": 20,
+    "errors": 0,
+    "scored": 20,
+    "correct": 20,
+    "accuracy": 1.0,
+    "recall": {
+      "SUPPORTS": "5/5",
+      "MISREPRESENTS": "5/5",
+      "METADATA_ERROR": "4/4",
+      "NOT_FOUND": "3/3",
+      "UNVERIFIABLE": "3/3"
+    },
+    "confusion": {
+      "SUPPORTS": {
+        "SUPPORTS": 5
+      },
+      "MISREPRESENTS": {
+        "MISREPRESENTS": 5
+      },
+      "METADATA_ERROR": {
+        "METADATA_ERROR": 4
+      },
+      "NOT_FOUND": {
+        "NOT_FOUND": 3
+      },
+      "UNVERIFIABLE": {
+        "UNVERIFIABLE": 3
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "supports-transformer",
+      "expected": "SUPPORTS",
+      "actual": "SUPPORTS",
+      "quote": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+      "reason": "The abstract explicitly states that the Transformer is based solely on attention mechanisms and dispenses with recurrence and convolutions entirely."
+    },
+    {
+      "id": "supports-bert",
+      "expected": "SUPPORTS",
+      "actual": "SUPPORTS",
+      "quote": "Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers.",
+      "reason": "The abstract explicitly states that BERT pre-trains deep bidirectional representations by jointly conditioning on both left and right context in all layers."
+    },
+    {
+      "id": "supports-adam",
+      "expected": "SUPPORTS",
+      "actual": "SUPPORTS",
+      "quote": "We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments.",
+      "reason": "The abstract explicitly states that Adam is a first-order gradient-based optimization algorithm based on adaptive estimates of lower-order moments."
+    },
+    {
+      "id": "supports-resnet",
+      "expected": "SUPPORTS",
+      "actual": "SUPPORTS",
+      "quote": "We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions.",
+      "reason": "The abstract explicitly states that layers are reformulated as learning residual functions with reference to the layer inputs within a residual learning framework designed to ease the training of deeper networks."
+    },
+    {
+      "id": "supports-lora",
+      "expected": "SUPPORTS",
+      "actual": "SUPPORTS",
+      "quote": "We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks.",
+      "reason": "The abstract explicitly states that LoRA freezes pre-trained model weights and injects trainable rank decomposition matrices into each Transformer layer."
+    },
+    {
+      "id": "misrep-bert-unidirectional",
+      "expected": "MISREPRESENTS",
+      "actual": "MISREPRESENTS",
+      "quote": "Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers.",
+      "reason": "The claim states that BERT is pre-trained left-to-right only, whereas the abstract explicitly states that BERT is designed to pre-train bidirectional representations by conditioning on both left and right context."
+    },
+    {
+      "id": "misrep-transformer-recurrence",
+      "expected": "MISREPRESENTS",
+      "actual": "MISREPRESENTS",
+      "quote": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+      "reason": "The claim states that the Transformer combines attention with recurrent layers, whereas the abstract explicitly states that it dispenses with recurrence entirely."
+    },
+    {
+      "id": "misrep-adam-second-order",
+      "expected": "MISREPRESENTS",
+      "actual": "MISREPRESENTS",
+      "quote": "We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments.",
+      "reason": "The abstract explicitly states that Adam is a first-order optimization method based on lower-order moments, directly contradicting the claim that it is a second-order method computing and inverting the Hessian matrix."
+    },
+    {
+      "id": "misrep-gpt3-finetuning",
+      "expected": "MISREPRESENTS",
+      "actual": "MISREPRESENTS",
+      "quote": "For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model.",
+      "reason": "The abstract explicitly states that GPT-3 is applied without any gradient updates or fine-tuning, directly contradicting the claim."
+    },
+    {
+      "id": "misrep-cot-small-models",
+      "expected": "MISREPRESENTS",
+      "actual": "MISREPRESENTS",
+      "quote": "In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting.",
+      "reason": "The abstract states that chain-of-thought prompting benefits sufficiently large language models rather than working best in small models and disappearing as they get larger."
+    },
+    {
+      "id": "meta-transformer-year",
+      "expected": "METADATA_ERROR",
+      "actual": "METADATA_ERROR",
+      "quote": null,
+      "reason": "Citation details do not match the paper."
+    },
+    {
+      "id": "meta-bert-first-author",
+      "expected": "METADATA_ERROR",
+      "actual": "METADATA_ERROR",
+      "quote": null,
+      "reason": "Citation details do not match the paper."
+    },
+    {
+      "id": "meta-adam-extra-author",
+      "expected": "METADATA_ERROR",
+      "actual": "METADATA_ERROR",
+      "quote": null,
+      "reason": "Citation details do not match the paper."
+    },
+    {
+      "id": "meta-lora-first-author",
+      "expected": "METADATA_ERROR",
+      "actual": "METADATA_ERROR",
+      "quote": null,
+      "reason": "Citation details do not match the paper."
+    },
+    {
+      "id": "notfound-quantum-folding",
+      "expected": "NOT_FOUND",
+      "actual": "NOT_FOUND",
+      "quote": null,
+      "reason": "No arXiv paper with a matching title."
+    },
+    {
+      "id": "notfound-protein-routing",
+      "expected": "NOT_FOUND",
+      "actual": "NOT_FOUND",
+      "quote": null,
+      "reason": "No arXiv paper with a matching title."
+    },
+    {
+      "id": "notfound-sparse-retrieval-scaling",
+      "expected": "NOT_FOUND",
+      "actual": "NOT_FOUND",
+      "quote": null,
+      "reason": "No arXiv paper with a matching title."
+    },
+    {
+      "id": "unverifiable-transformer-dropout",
+      "expected": "UNVERIFIABLE",
+      "actual": "UNVERIFIABLE",
+      "quote": null,
+      "reason": "The abstract does not mention the dropout rate used in the base Transformer model."
+    },
+    {
+      "id": "unverifiable-bert-params",
+      "expected": "UNVERIFIABLE",
+      "actual": "UNVERIFIABLE",
+      "quote": null,
+      "reason": "The abstract does not mention the number of parameters in BERT-base."
+    },
+    {
+      "id": "unverifiable-resnet-weight-decay",
+      "expected": "UNVERIFIABLE",
+      "actual": "UNVERIFIABLE",
+      "quote": null,
+      "reason": "The abstract does not mention the weight decay value used for training the residual networks."
+    }
+  ]
+}
